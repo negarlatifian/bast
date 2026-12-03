@@ -118,6 +118,18 @@
         }
       ]
     },
+    "Visual Documentation": {
+      "items": [
+        { "description": "یزد، ۱۳۹۷. از آرشیو هنرمند." },
+        { "description": "یزد، ۱۳۹۷. از آرشیو هنرمند." },
+        { "description": "نمای هوایی از پشت‌بام‌های متصل. یزد، ۱۳۹۷. هلی‌شات: ابراهیم سرداری." },
+        { "description": "یزد، ۱۳۹۷. از آرشیو هنرمند." },
+        { "description": "یزد، ۱۳۹۷. از آرشیو هنرمند." },
+        { "description": "یزد، ۱۳۹۷. از آرشیو هنرمند." },
+        { "description": "یزد، ۱۳۹۷. از آرشیو هنرمند." },
+        { "description": "یزد، ۱۳۹۷. عکس: امیرحسین دهقان." }
+      ]
+    },
     "Editorial Notes": [
       "این مدخل بر اساس گفت‌وگو با فاطمه فضایل اردکانی تهیه و با همکاری هنرمند ویرایش شده است."
     ]
@@ -254,7 +266,48 @@
     ]
   },
   "Visual Documentation": {
-    "items": []
+    "items": [
+      {
+        "type": "photo",
+        "src": "/images/white-cubes/1.webp",
+        "description": "Yazd, 2018. Courtesy of the artist."
+      },
+      {
+        "type": "photo",
+        "src": "/images/white-cubes/2.webp",
+        "description": "Yazd, 2018. Courtesy of the artist."
+      },
+      {
+        "type": "photo",
+        "src": "/images/white-cubes/3.webp",
+        "description": "Aerial view of the connected roofs. Yazd, 2018. Helishot by Ebrahim Sardari."
+      },
+      {
+        "type": "photo",
+        "src": "/images/white-cubes/4.webp",
+        "description": "Yazd, 2018. Courtesy of the artist."
+      },
+      {
+        "type": "photo",
+        "src": "/images/white-cubes/5.webp",
+        "description": "Yazd, 2018. Courtesy of the artist."
+      },
+      {
+        "type": "photo",
+        "src": "/images/white-cubes/7.webp",
+        "description": "Yazd, 2018. Courtesy of the artist."
+      },
+      {
+        "type": "photo",
+        "src": "/images/white-cubes/8.webp",
+        "description": "Yazd, 2018. Courtesy of the artist."
+      },
+      {
+        "type": "photo",
+        "src": "/images/white-cubes/9.webp",
+        "description": "Yazd, 2018. Photo by Amir Hossein Dehghan."
+      }
+    ]
   },
   "Editorial Notes": [
     "This entry was prepared based on a conversation with Fatemeh Fazael Ardakani, and edited in collaboration with the artist."
