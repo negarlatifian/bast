@@ -9,6 +9,7 @@ import {
   getProjectPreviewText,
   localizeProject,
   projects,
+  shouldSkipImageOptimization,
 } from '@/lib/projects';
 import { getDictionary } from '@/lib/dictionaries';
 import { isLocale, localizeHref, locales } from '@/lib/i18n';
@@ -409,7 +410,7 @@ export default async function Page({
             fill
             priority
             sizes='100vw'
-            className='object-cover'
+            unoptimized={shouldSkipImageOptimization(imageSrc)}            className='object-cover'
             style={{ objectPosition: imagePosition }}
           />
           <div className='absolute inset-0 bg-[#d67878]/68 mix-blend-multiply' />

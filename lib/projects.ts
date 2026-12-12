@@ -130,7 +130,30 @@ export type ProjectMedia = {
   type: 'photo' | 'video' | 'link';
   src: string;
   description: string;
+  /** Serve the file as-is instead of through the image optimizer. */
+  unoptimized?: boolean;
 };
+
+/**
+ * Local images below this size are already small enough to serve as-is.
+ * Skipping the optimizer for them keeps them off Vercel's image
+ * transformation quota — once that quota runs out, uncached
+ * `/_next/image` requests fail and photos show as broken.
+ */
+const optimizeAboveBytes = 300 * 1024;
+
+export function shouldSkipImageOptimization(src: string): boolean {
+  if (!src.startsWith('/')) {
+    return false;
+  }
+
+  try {
+    const filePath = path.join(process.cwd(), 'public', decodeURI(src));
+    return fs.statSync(filePath).size < optimizeAboveBytes;
+  } catch {
+    return false;
+  }
+}
 
 export const projects = [
   anExperienceInTir,
@@ -434,6 +457,7 @@ function getFolderMedia(project: Project): ProjectMedia[] {
         type: getMediaType(src),
         src,
         description: '',
+        unoptimized: shouldSkipImageOptimization(src),
       };
     });
 }
@@ -448,6 +472,7 @@ export function getProjectMedia(project: Project): ProjectMedia[] {
           type: getMediaType(src),
           src,
           description: item.description,
+          unoptimized: shouldSkipImageOptimization(src),
         };
       }) ?? [];
 

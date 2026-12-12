@@ -180,6 +180,7 @@ export default function ProjectMediaStrip({
                         alt={item.description || title}
                         fill
                         sizes='(min-width: 1024px) 544px, 78vw'
+                        unoptimized={item.unoptimized}
                         className='object-cover'
                         onLoad={(event) =>
                           updateImageRatio(
@@ -280,6 +281,7 @@ export default function ProjectMediaStrip({
                   alt={activePhoto.description || title}
                   fill
                   sizes='100vw'
+                  unoptimized={activePhoto.unoptimized}
                   className='object-contain'
                   priority
                 />
