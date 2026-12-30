@@ -1,0 +1,273 @@
+{
+  "slug": "free-throw",
+  "fa": {
+    "1. Basic Information": {
+      "Project Title": "پرتاب آزاد",
+      "Artist / Group / Collective / Organizer / Supervisor / Initiator": [
+        "بهزاد هاتفی و سوفیا هاتفی"
+      ],
+      "Location": { "text": "تهران" },
+      "Year / Time Period": { "text": "۱۴۰۰" },
+      "Featured Project Image": { "alt": "پرتاب آزاد" },
+      "Thematic Tags": ["فضای عمومی و شهری", "بازی", "مداخله", "میراث و مکان"]
+    },
+    "sections": [
+      {
+        "id": "2",
+        "title": "معرفی کوتاه پروژه",
+        "paragraphs": [
+          "«پرتاب آزاد» مداخله‌ای سه‌ساعته در حاشیه‌ی یک زمین بازی متروک و محصور در شمال‌شرق تهران شکل گرفت؛ زمینی که زمانی محل بازی و تعامل بوده و اکنون با حصار فلزی از دسترس خارج شده است. بهزاد و سوفیا هاتفی با آوردن چند توپ و دعوت از دوستان و رهگذران، برای نزدیک به سه ساعت بازی و پرتاب توپ را به کنار این فضای رهاشده بازگرداندند."
+        ]
+      },
+      {
+        "id": "3",
+        "title": "زمینه و بستر اجرا",
+        "paragraphs": [
+          "مکان مداخله زمین بازی کوچکی است در نبش کوچه‌ی سرو در بلوار آرش شرقی. نشانه‌های گذشته‌ی آن هنوز باقی است: بقایای یک تیر زنگارگرفته‌ی بسکتبال، سکوی سیمانی تماشاگران و خط‌کشی‌های رنگ‌ورورفته. اکنون اما دور تا دور زمین حصار بلندی کشیده شده، آسفالت آن با چکش برقی شخم خورده و علف‌های هرز میان شکاف‌ها روییده و خشکیده‌اند. درهای ورودی با آهن جوش خورده و راهی به داخل محوطه نیست.",
+          "انتخاب این بستر پیش از هر چیز به‌سبب موقعیت آن به‌عنوان فضایی حذف‌شده از زیست اجتماعی بود؛ جایی که پیش‌تر بخشی از زندگی روزمره‌ی محله محسوب می‌شد و حالا از چرخه‌ی آن بیرون افتاده است. همین نسبت میان زمین و ساکنان در جریان اجرا آشکار شد: چند تن از رهگذران از اهالی همان محله بودند و درباره‌ی گذشته‌ی زمین صحبت کردند، از روزهایی که این زمینِ اکنون محصور، محل بازی دوران کودکی و نوجوانی‌شان بوده است. اجرای کنش در چنین فضایی، بیرون از گالری و فضاهای متعارف هنری، کار را مستقیماً در نسبت با همان مکانِ محل بحث و با کسانی که آن را به یاد داشتند قرار داد."
+        ]
+      },
+      {
+        "id": "5",
+        "title": "انگیزه‌ها و پرسش‌های پروژه",
+        "paragraphs": [
+          "کنش از دلِ مواجهه‌ای روزمره بیرون آمد: زمین در مسیر خانه‌ی هنرمندان بود و بارها هنگام عبور توجهشان را جلب کرده بود؛ فضایی که زمانی محل بازی، تعامل و کنش جمعی بوده و اکنون از چرخه‌ی زندگی شهری حذف شده است. پرتاب آزاد به مسئله‌ی حذف فضاهای عمومی، از‌بین‌رفتن امکان بازی و تبدیل کنش جمعی به تجربه‌ای فردی می‌پرداخت. در نگاه هنرمندان، سیاست‌های مدیریت شهری، ساختارهای کنترلی بر فضاهای عمومی و شرایط اجتماعی–اقتصادی مؤثر بر دسترسی شهروندان به فضاهای جمعی، در انتخاب مکان و شکل کار نقش داشته‌اند. اعلامیه‌ی دعوت به کنش، همین موقعیت را چنین صورت‌بندی می‌کند:",
+          "هنرمندان از تثبیت یک معنای واحد برای کار پرهیز می‌کنند:"
+        ],
+        "quotes": [
+          {
+            "text": "آن سوی حصار ما در تکاپوی زندگی هستیم، بدون همبازی، بدون توپ، بدون گل و تنها پرتاب آزاد… شما به «پرتاب آزاد» دعوتید.",
+            "attribution": "بهزاد و سوفیا هاتفی",
+            "afterParagraph": 0
+          },
+          {
+            "text": "نمی‌خواهم برای این پروژه معنای مشخصی مانند اعتراض یا بیانیه‌ی اجتماعی قائل شوم. بیشتر فکر می‌کنم می‌توان آن را تلاشی برای جلب توجه به یک فضای شهری فراموش‌شده و تجربه‌ای از یک کنش جمعی و خودجوش شهروندی دانست؛ اینکه برای مدتی کوتاه، فضایی متروک دوباره به‌واسطه‌ی بازی و حضور آدم‌ها زنده شود.",
+            "attribution": "بهزاد هاتفی"
+          }
+        ]
+      },
+      {
+        "id": "6",
+        "title": "محدودیت‌ها و راهبردها",
+        "paragraphs": [
+          "فضایی عمومی که خود موضوع کنترل و محصورسازی بود بیشترین اعمال محدودیت و خطر را می‌کرد. در میانه‌ی اجرا، یک خودروی پلیس کنار زمین توقف کرد و به پرسشگری از فعالیت پرداخت. پس از آنکه هنرمندان توضیح دادند که مشغول یک بازی جمعی‌اند، مأمور از آن‌ها خواست دفعه‌ی بعد که بازمی‌گردد، وسایل را جمع کنند اما دیگر بازنگشت و اجرا بدون مشکل تا پایان ادامه یافت."
+        ]
+      },
+      { "id": "7", "title": "گالری", "paragraphs": [] },
+      {
+        "id": "8",
+        "title": "همکاران / حامیان",
+        "paragraphs": [
+          "پروژه بدون همکار نهادی، کیوریتور یا حامی مالی و به شکل خودگردان شکل گرفت."
+        ]
+      },
+      {
+        "id": "10",
+        "title": "نوشته‌ها درباره پروژه",
+        "paragraphs": [
+          "ماهور طوسی، [«جهان‌های موازی»](https://darjaryanprojects.com/content/parallel-wolds/)، در جریان."
+        ]
+      },
+      {
+        "id": "11",
+        "title": "درباره هنرمند",
+        "paragraphs": [
+          "بهزاد هاتفی و سوفیا هاتفی زوج هنرمندی هستند که در حوزه‌ی هنر معاصر با رویکردی چندرسانه‌ای فعالیت می‌کنند. از سال ۲۰۱۵ پروژه‌های مشترک خود را به‌صورت رسمی دنبال می‌کنند.",
+          "وبسایت/تلگرام: Behzadhatefi@ | ایمیل: [behzadhatefi@gmail.com](mailto:behzadhatefi@gmail.com)"
+        ]
+      }
+    ],
+    "Participation & Process": {
+      "subsections": [
+        {
+          "title": "",
+          "paragraphs": [
+            "کنش با حضور چند تن از دوستان و آشنایان آغاز شد که کنار زمینِ محصور جمع شدند و توپ‌ها را به داخل زمین پرتاب کردند. با شکل‌گرفتن این جمع، عابران نیز به‌تدریج جذب می‌شدند؛ بعضی مکث می‌کردند، بعضی سؤال می‌پرسیدند و برخی خود در پرتاب توپ‌ها شرکت می‌کردند. در کنار رهگذران، چند تن از همکاران هنرمند نیز به‌واسطه‌ی اطلاع‌رسانی در اینستاگرام به اجرا پیوستند. یکی دو نفر حتی کوشیدند از میله‌های جوش‌خورده بالا بروند و وارد زمین شوند، نه فقط برای پرتاب توپ، بلکه برای تجربه‌ی دوباره‌ی خودِ آن فضا.",
+            "در طراحی اولیه، دو هنرمند نقش خود را «ایجاد بستر و طرح مسئله» تعریف کرده بودند و مشارکت را نه به‌صورت مستقیم، بلکه بر پایه‌ی مواجهه و خوانشِ فضا در نظر گرفته بودند؛ مخاطب از راه مشاهده، پرسش و نسبت‌دادن تجربه‌ی شخصی خود به مکان، بخشی از کنش می‌شد. آنچه در عمل رخ داد، همین مواجهه را به حضوری جمعی و مداخله‌جو گسترش داد.",
+            "پس از سه ساعت و در پایان، افرادِ جمع‌آوری‌کننده‌ی زباله‌های قابل بازیافت وارد زمین شدند و همه‌ی توپ‌ها را به‌عنوان پلاستیک بازیافتی جمع کردند و بردند؛ توپ‌ها تنها حدود بیست دقیقه پس از پایان اجرا در زمین ماندند."
+          ]
+        }
+      ]
+    },
+    "Visual Documentation": {
+      "items": [
+        { "description": "از آرشیو هنرمند" },
+        { "description": "از آرشیو هنرمند" },
+        { "description": "از آرشیو هنرمند" },
+        { "description": "از آرشیو هنرمند" },
+        { "description": "از آرشیو هنرمند" },
+        { "description": "از آرشیو هنرمند" },
+        { "description": "از آرشیو هنرمند" },
+        { "description": "از آرشیو هنرمند" },
+        { "description": "از آرشیو هنرمند" },
+        { "description": "از آرشیو هنرمند" },
+        { "description": "از آرشیو هنرمند" },
+        { "description": "از آرشیو هنرمند" },
+        { "description": "از آرشیو هنرمند" },
+        { "description": "از آرشیو هنرمند" },
+        { "description": "از آرشیو هنرمند" },
+        { "description": "از آرشیو هنرمند" },
+        { "description": "از آرشیو هنرمند" },
+        { "description": "از آرشیو هنرمند" },
+        { "description": "از آرشیو هنرمند" },
+        { "description": "از آرشیو هنرمند" },
+        { "description": "از آرشیو هنرمند" },
+        { "description": "از آرشیو هنرمند" },
+        { "description": "از آرشیو هنرمند" },
+        { "description": "از آرشیو هنرمند" },
+        { "description": "از آرشیو هنرمند" },
+        { "description": "از آرشیو هنرمند" },
+        { "description": "از آرشیو هنرمند" },
+        { "description": "از آرشیو هنرمند" },
+        { "description": "از آرشیو هنرمند" },
+        { "description": "از آرشیو هنرمند" },
+        { "description": "از آرشیو هنرمند" },
+        { "description": "از آرشیو هنرمند" }
+      ]
+    },
+    "Editorial Notes": [
+      "این متن بر اساس مطالب به اشتراک‌گذاشته‌شده از سوی هنرمندان آماده شده است."
+    ]
+  },
+  "1. Basic Information": {
+    "Project Title": "Free Throw",
+    "Artist / Group / Collective / Organizer / Supervisor / Initiator": [
+      "Sofia Hatefi and Behzad Hatefi"
+    ],
+    "Location": {
+      "text": "Tehran",
+      "city": "Tehran",
+      "country": "",
+      "venue": ""
+    },
+    "Year / Time Period": {
+      "text": "2022"
+    },
+    "Thematic Tags": ["Public & Urban Space", "Play", "Intervention", "Heritage & Place"],
+    "Featured Project Image": {
+      "url": "/images/free_throw/thumb.webp",
+      "alt": "Free Throw"
+    }
+  },
+  "sections": [
+    {
+      "id": "2",
+      "title": "Project Overview",
+      "paragraphs": [
+        "*Free Throw* was a three-hour intervention staged at the edge of an abandoned, fenced-off playground in northeastern Tehran; a lot that had once been a place of play and interaction and is now closed off by a metal fence. Bringing along a few balls and inviting friends and passersby, Behzad and Sofia Hatefi returned to play and threw balls to the edge of this abandoned space for nearly three hours."
+      ]
+    },
+    {
+      "id": "3",
+      "title": "Context & Site",
+      "paragraphs": [
+        "The site of the intervention is a small playground on the corner of Sarv Alley on East Arash Boulevard in Tehran. Traces of its past remain: the remnants of a rusted basketball post, a concrete spectators' bench, and faded line markings. Now, though, a tall fence has been run all the way around the lot, its asphalt broken up with a jackhammer, and weeds have grown and dried in the cracks. The entrance gates have been welded shut with iron, and there is no way into the enclosure.",
+        "The choice of this setting was, above all, on account of its status as a space removed from social life: a place that had once been part of the neighborhood's everyday life and has now fallen out of its cycle. This very relationship between the lot and its residents surfaced during the performance: several of the passersby were locals from the same neighborhood and spoke about the lot's past, about the days when this now-enclosed ground had been the site of their childhood and adolescent play. Acting as such a space, outside the gallery and conventional art venues, placed the work directly in relation to the very site in question and to those who remembered it."
+      ]
+    },
+    {
+      "id": "5",
+      "title": "Motivations & Questions",
+      "paragraphs": [
+        "The action grew out of an everyday encounter: the lot lay on the artists' route home and had repeatedly caught their attention as they passed; a space that had once been a place of play, interaction, and collective action and is now removed from the cycle of urban life. *Free Throw* addressed the erasure of public spaces, the disappearance of the possibility of play, and the turning of collective action into an individual experience. In the artists' view, urban-management policies, structures of control over public spaces, and the social and economic conditions affecting citizens' access to shared spaces all played a part in the choice of site and form of the work. The call to action framed this situation as follows:",
+        "The artists avoid fixing a single meaning for the work:"
+      ],
+      "quotes": [
+        {
+          "text": "On this side of the fence we are caught up in the struggle of living, without a playmate, without a ball, without a goal, and only a free throw… You are invited to \"Free Throw.\"",
+          "attribution": "Behzad and Sofia Hatefi",
+          "afterParagraph": 0
+        },
+        {
+          "text": "I don't want to assign this project a definite meaning such as protest or a social statement. I think of it more as an attempt to draw attention to a forgotten urban space and as an experience of a spontaneous, collective act of citizenship; that for a short while an abandoned space might come alive again through play and the presence of people.",
+          "attribution": "Behzad Hatefi"
+        }
+      ]
+    },
+    {
+      "id": "6",
+      "title": "Conditions & Negotiations",
+      "paragraphs": [
+        "A public space that was itself the object of control and enclosure imposed the greatest restriction and risk. Midway through the performance, a police car stopped beside the lot and questioned the activity. After the artists explained that they were engaged in a collective game, the officer told them that the next time he came back they would have to pack up; but he did not return, and the performance continued without incident to the end."
+      ]
+    },
+    {
+      "id": "7",
+      "title": "Documentation",
+      "paragraphs": []
+    },
+    {
+      "id": "8",
+      "title": "Collaborators & Support",
+      "paragraphs": [
+        "The project took shape autonomously, without an institutional partner, curator, or financial backer."
+      ]
+    },
+    {
+      "id": "10",
+      "title": "Further Resources",
+      "paragraphs": [
+        "Mahour Toosi, [“Parallel Worlds”](https://darjaryanprojects.com/content/parallel-wolds/), Dar Jaryan (in Persian)."
+      ]
+    },
+    {
+      "id": "11",
+      "title": "About the Artist",
+      "paragraphs": [
+        "**Behzad Hatefi and Sofia Hatefi** are an artist couple working in contemporary art with a multimedia approach. They have been pursuing their joint projects formally since 2015.",
+        "Website/Telegram: @Behzadhatefi | Email: [behzadhatefi@gmail.com](mailto:behzadhatefi@gmail.com)"
+      ]
+    }
+  ],
+  "Participation & Process": {
+    "subsections": [
+      {
+        "title": "",
+        "paragraphs": [
+          "The action began with a few friends and acquaintances gathering beside the fenced-off lot and throwing the balls inside. As this group formed, passersby were gradually drawn in; some paused, some asked questions, and some took part in throwing the balls themselves. Alongside the passersby, several of the artists' colleagues joined the performance after learning of it on Instagram. One or two even tried to climb the welded bars and enter the lot, not only to throw a ball but to experience the space itself once more.",
+          "In their initial plan, the two artists had defined their role as \"creating a setting and posing the problem,\" conceiving of participation not directly but on the basis of encounter and a reading of the space; the audience became part of the action through observing, questioning, and relating their own personal experience to the place. What happened in practice expanded this encounter into a collective and interventionist presence.",
+          "After three hours, at the end, waste-recycling collectors entered the lot and gathered all the balls as recyclable plastic and took them away; the balls remained in the lot only about twenty minutes after the performance ended."
+        ]
+      }
+    ]
+  },
+  "Visual Documentation": {
+    "items": [
+      { "type": "photo", "src": "/images/free_throw/01.webp", "description": "Courtesy of the artists." },
+      { "type": "photo", "src": "/images/free_throw/02.webp", "description": "Courtesy of the artists." },
+      { "type": "photo", "src": "/images/free_throw/03.webp", "description": "Courtesy of the artists." },
+      { "type": "photo", "src": "/images/free_throw/04.webp", "description": "Courtesy of the artists." },
+      { "type": "photo", "src": "/images/free_throw/05.webp", "description": "Courtesy of the artists." },
+      { "type": "photo", "src": "/images/free_throw/06.webp", "description": "Courtesy of the artists." },
+      { "type": "photo", "src": "/images/free_throw/07.webp", "description": "Courtesy of the artists." },
+      { "type": "photo", "src": "/images/free_throw/08.webp", "description": "Courtesy of the artists." },
+      { "type": "photo", "src": "/images/free_throw/09.webp", "description": "Courtesy of the artists." },
+      { "type": "photo", "src": "/images/free_throw/10.webp", "description": "Courtesy of the artists." },
+      { "type": "photo", "src": "/images/free_throw/11.webp", "description": "Courtesy of the artists." },
+      { "type": "photo", "src": "/images/free_throw/12.webp", "description": "Courtesy of the artists." },
+      { "type": "photo", "src": "/images/free_throw/13.webp", "description": "Courtesy of the artists." },
+      { "type": "photo", "src": "/images/free_throw/14.webp", "description": "Courtesy of the artists." },
+      { "type": "photo", "src": "/images/free_throw/15.webp", "description": "Courtesy of the artists." },
+      { "type": "photo", "src": "/images/free_throw/16.webp", "description": "Courtesy of the artists." },
+      { "type": "photo", "src": "/images/free_throw/17.webp", "description": "Courtesy of the artists." },
+      { "type": "photo", "src": "/images/free_throw/18.webp", "description": "Courtesy of the artists." },
+      { "type": "photo", "src": "/images/free_throw/19.webp", "description": "Courtesy of the artists." },
+      { "type": "photo", "src": "/images/free_throw/20.webp", "description": "Courtesy of the artists." },
+      { "type": "photo", "src": "/images/free_throw/21.webp", "description": "Courtesy of the artists." },
+      { "type": "photo", "src": "/images/free_throw/22.webp", "description": "Courtesy of the artists." },
+      { "type": "photo", "src": "/images/free_throw/23.webp", "description": "Courtesy of the artists." },
+      { "type": "photo", "src": "/images/free_throw/24.webp", "description": "Courtesy of the artists." },
+      { "type": "photo", "src": "/images/free_throw/25.webp", "description": "Courtesy of the artists." },
+      { "type": "photo", "src": "/images/free_throw/26.webp", "description": "Courtesy of the artists." },
+      { "type": "photo", "src": "/images/free_throw/27.webp", "description": "Courtesy of the artists." },
+      { "type": "photo", "src": "/images/free_throw/28.webp", "description": "Courtesy of the artists." },
+      { "type": "photo", "src": "/images/free_throw/29.webp", "description": "Courtesy of the artists." },
+      { "type": "photo", "src": "/images/free_throw/30.webp", "description": "Courtesy of the artists." },
+      { "type": "photo", "src": "/images/free_throw/31.webp", "description": "Courtesy of the artists." },
+      { "type": "photo", "src": "/images/free_throw/32.webp", "description": "Courtesy of the artists." }
+    ]
+  },
+  "Editorial Notes": [
+    "This text was prepared on the basis of materials shared by the artists."
+  ]
+}

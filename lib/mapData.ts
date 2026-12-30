@@ -74,6 +74,7 @@ export const projectCityLinks: Record<string, MapCityId[]> = {
   doorsoo: ['tehran'],
   'enghelab-azadi': ['tehran'],
   'an-equivalence-of-our-distance': ['tehran'],
+  'free-throw': ['tehran'],
   kairos: ['yazd'],
   'mapping-karimkhan': ['tehran'],
   'knockout-tournament-ping-pong': ['tehran'],

@@ -11,6 +11,7 @@ import daab from '@/data/projects/daab.json';
 import doorsoo from '@/data/projects/doorsoo.json';
 import enghelabAzadi from '@/data/projects/enghelab-azadi.json';
 import equivalenceDistance from '@/data/projects/equivalence-distance.json';
+import freeThrow from '@/data/projects/free-throw.json';
 import fromAfarIKissYou from '@/data/projects/from-afar-i-kiss-you.json';
 import kairos from '@/data/projects/kairos.json';
 import karimkhan from '@/data/projects/karimkhan.json';
@@ -163,6 +164,7 @@ export const projects = [
   doorsoo,
   enghelabAzadi,
   equivalenceDistance,
+  freeThrow,
   fromAfarIKissYou,
   kairos,
   karimkhan,
